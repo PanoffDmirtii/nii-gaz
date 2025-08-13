@@ -1,0 +1,51 @@
+.btnResetDb {
+    border: 1px solid #dc0a31;
+    border-radius: 8px;
+    background-color: #fff;
+    color: #dc0a31;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 13px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 22px;
+}
+
+.block {
+    padding: 66px 57px;
+}
+
+.content {
+    background-color: #fff;
+    border-radius: 16px;
+    padding: 26px;
+}
+
+.actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-basis: 60%;
+}
+
+.right {
+    flex-basis: 40%;
+}
+
+.left > :nth-child(n) {
+    margin-right: 20px;
+}
+
+.table-header {
+    font-size: 33px;
+    font-weight: 600;
+}

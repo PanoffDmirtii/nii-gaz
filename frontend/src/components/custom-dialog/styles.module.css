@@ -1,0 +1,27 @@
+.content {
+    padding: 25px;
+}
+
+.title {
+    font-weight: 600;
+    font-size: 19px;
+    margin: 0 0 20px 0;
+    text-align: left;
+}
+
+.description {
+    font-size: 19px;
+    font-weight: 400;
+    text-align: left;
+}
+
+.measurement {
+    font-size: 19px;
+    font-weight: 400;
+    text-align: left;
+}
+
+.chart {
+    /*height: 300px;*/
+    margin-top: 20px;
+}
